@@ -1,0 +1,16 @@
+module.exports = {
+    DeviceService: require('./device.service'),
+    CasesCodeService: require('./case.service'),
+    DeviceHistoryService: require('./device-history.service'),
+    MaintenanceService: require('./maintenance.service'),
+    MeasuringPointService: require('./measuring-point.service'),
+    CustomerService: require('./customer.service'),
+    BranchService: require('./branch.service'),
+    ProvincesService: require('./provinces.service'),
+    DistrictsService: require('./districts.service'),
+    SubDistrictsService: require('./sub-districts.service'),
+    AttachmentService: require('./attachment.service'),
+    BomService: require('./bom.service'),
+    DeviceTypeService: require('./device-type.service'),
+    PlanService: require('./plan.service'),
+}
